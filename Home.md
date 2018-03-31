@@ -91,9 +91,21 @@ If you created or modified a KeePass database with **Smart Certificate Provider*
 
 # Smart Cards
 To be more secure, I recommend to use Smart Card that adds additional security layer to your KeePass database. 
-**Reasons why to use Smart Card**: 
+
+## Reasons why to use Smart Card
 * it requires to enter PIN before anyone can access any certificate stored on Smart Card
 * if you loose your Smart Card and someone will try to use it, there are only 3 attempts to enter valid PIN and if you don't enter valid PIN after 3rd try, the Smart Card is locked
 * the certificate's Private Key is not accessible to be read (_even from this plugin_), so someone can't stole your sensitive data
 * you can securely store KeePass database on shared online drive (_like DropBox, OneDrive, Google Drive etc..._), because you own the Smart Card so the certificate is safe
-* if you are worried about leaked password used to encrypt KeePass database or your database was stolen (_you lost laptop or some kind of virus / malware that can trace your keyboard inputs + it can upload somewhere your KeePass database_), you don't have to worry because, without the Smart Card and PIN no one would be able open the database
+* if you are worried about leaked password used to encrypt KeePass database or your database was stolen (_you lost laptop or some kind of virus / malware that can trace your keyboard inputs + it can upload somewhere your KeePass database_), you don't have to worry, because without the Smart Card and PIN no one would be able open the database
+
+## Tested Smart Cards
+I have tested these Smart Cards: 
+* [YUBIKEY NEO](https://www.yubico.com/products/yubikey-hardware/yubikey-neo/)
+* [Gold Key Tokens](http://www.goldkey.com/goldkey-security-token/)
+> but in theory it should work with any Smart Card.
+
+## Add certificate to a Smart Card
+Each Smart Card has its own way how you can insert / import a certificate into it. 
+
+You can find more info on [Yubico.com](https://www.yubico.com/solutions/smart-card/) or [GoldKey.com](http://www.goldkey.com/smart-card-piv/)
