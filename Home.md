@@ -22,4 +22,7 @@ If you would like to start use the KeePass password manager to securely store an
 2. Now you should see **Create New Password Database** dialog, where you should specify file name and path where would be your new KeePass database file created.
 > It is recommended to store database to some synchronized folder (_like on DropBox, Google Drive, OneDrive etc ..._) or any folder that you backup periodically. If you PC is stolen or has some hardware issue, you will prevent loose of your sensitive data stored in KeePass database.
 3. After selecting file name and path you will see another dialog **Create Composite Master Key**, where you would see fields:
-   - **Master password** - 
+   - **Master password** - enter a password that you will use to open KeePass database
+   - Repeat password - enter same password again for typo check (_if Master & Repeat password do not match, the Repeat password field would have red background_) 
+> Now you can click on **Ok** button (_**don't do that now**, this quote is for your information only_) and you would go to **Database settings** dialog and if you click **Ok** button again, you would see new opened KeePass database. After saving database (_press Ctrl + S or File / Save menu_) it will create new KeePass database file on your hard drive that is **encrypted** by your **Master password ONLY**.
+> To use this plugin and add more security to new KeePass database, please **go to step 4 without clicking Ok button**.
