@@ -81,10 +81,10 @@ If you created or modified a KeePass database with **Smart Certificate Provider*
 
 1. **Open Database** dialog, you need to check **Key File** checkbox and select in drop-down on right side **Smart Certificate Provider** and enter **Master password** (_if used_) and click on **Ok** button
 
-> The next step would occur only if you didn't already open KeePass database earlier. The plugin securely caches used certificate in memory, so you don't have to choose certificate every time you open KeePass database. The cache is valid only in running KeePass application, so if you close the application, you would need choose the certificate again
+> The next step would occur only if you didn't already open KeePass database earlier. The plugin securely caches used certificate in memory, so you don't have to choose certificate every time you open KeePass database. The cache is valid only in running KeePass application, so if you close the application, you would need choose the certificate again. _This is feature of the plugin_
 
 2. It should display available certificates in your Windows including certificates stored on your Smart Card. Select a certificate that you encrypted database with
 
 3. If you are using **Smart Card**, you would be prompted **to enter a PIN**, to be able to use certificate for KeePass database encryption
 
-> This would only apply, if you reinsert your Smart Card, because Windows caches used PIN, so you don't have to enter it every time you use Smart Card.
+> This would only apply, if you reinsert your Smart Card, because Windows caches used PIN, so you don't have to enter it every time you use Smart Card. _This is feature of the Windows operating system_
