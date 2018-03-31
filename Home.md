@@ -48,6 +48,30 @@ to **Database settings** dialog and if you click **Ok** button again, you would 
 
 9. Now you should see **Database settings** dialog where you can specify KeePass database settings. More info on [Database settings](https://keepass.info/help/v2/dbsettings.html) page
 
-10. Now you should see new opened KeePass database, and to create the database file press Ctrl + S or File / Save menu to save changes
+10. Now you should see new opened KeePass database, and to create the database file press **Ctrl** + **S** or **File** / **Save menu** to save changes
 
 11. The KeePass database is created and secured by your certificate
+
+## Modify existing KeePass database
+1. Open exiting KeePass database
+
+2. Go to **File** / **Change Master Key** menu
+3. that will open **Create Composite Master Key** dialog (_more info on [Composite Master Key](https://keepass.info/help/base/keys.html) page_), where you should see fields:
+   - **Master password** - enter a password that you will use to open KeePass database
+   - Repeat password - enter same password again for confirmation that you specified valid password (_if Master & Repeat password do not match, the Repeat password field would have red background_) 
+
+4. Click on **Show expert options** checkbox to expand advanced options of KeePass database
+
+5. Check **Key file / provider** checkbox and this will enable the drop-down on right side, where you can now select **Smart Certificate Provider** plugin
+
+> Do **NOT** check **Windows user account** checkbox, because you would not be able to use database on another PC
+
+6. Now you can click on **Ok** button to move to next dialog
+
+7. It should display available certificates in your Windows including certificates stored on your Smart Card. Select a certificate that you would like to use for additional encryption of your KeePass database
+
+> If you don't see your certificate, please insert your Smart Card into PC or import it in Windows store and click **Cancel** button and repeat the step to reload the certificate list. More info how to import certificates on Smart Card or in your PC in section bellow!
+
+8. If you are using **Smart Card**, you would be prompted **to enter a PIN**, to be able to use certificate for KeePass database encryption
+
+9. Now you need to save KeePass database to confirm changes
