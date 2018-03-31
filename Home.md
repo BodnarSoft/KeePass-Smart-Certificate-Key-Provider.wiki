@@ -30,5 +30,6 @@ If you would like to start use the KeePass password manager to securely store an
 5. Check **Key file / provider** checkbox and this will enable the drop-down on right side, where you can now select **Smart Certificate Provider** plugin
 6. Now you can click on **Ok** button to move to next dialog
 7. It should display available certificates in your Windows including certificates stored on your Smart Card. Select a certificate that you would like to use for additional encryption of your KeePass database
-> If you don't see your certificate, please insert your Smart Card into PC or import it in Windows store. More info in section bellow, how to import certificates on Smart Card or in your PC
+> If you don't see your certificate, please insert your Smart Card into PC or import it in Windows store and click **Cancel** button and repeat the step. More info how to import certificates on Smart Card or in your PC in section bellow!
+8. 
 
