@@ -3,8 +3,23 @@ This plugin is for [KeePass password manager](https://keepass.info/) application
 More basic details how to create new database [KeePass First Steps Tutorial](https://keepass.info/help/base/firststeps.html).
 
 # Installation & configuration
-## KeePass instalation
+## KeePass installation (_application & plugin_)
 1. download KeePass v2.x (_where **x** is current version, for example v2.38_) from [download page](https://keepass.info/download.html). You have two options for download:
    - Installer - it will download KeePass-2.x-Setup.exe that will be installed on your PC
-   - Portable - it will download KeePass-2.x.zip
- 
+   - Portable - it will download KeePass-2.x.zip that can be extracted to any location, including USB flash drive
+2. Install or unzip KeePass
+3. After installation make sure that application is not running, if yes, close KeePass
+4. Go to [Releases](../../releases/latest) page to download latest plugin **SmartCertificateKeyProviderPlugin.dll**
+5. Copy downloaded plugin **SmartCertificateKeyProviderPlugin.dll** into KeePass Plugin folder (_by default the KeePass Plugin folder can be found in **C:\Program Files (x86)\KeePass Password Safe 2\Plugins** folder after installation_)
+6. Start KeePass application from Start Menu
+
+> Now the KeePass application & plugin are installed on you PC.
+
+## Create new KeePass database
+If you would like to start use the KeePass password manager to securely store any sensitive data (_passwords, files etc..._), you need to create new KeePass database (_an encrypted file with sensitive data_).
+
+1. To create new database you can press **Ctrl + N** or go to **File** menu and click **New**.
+2. Now you should see **Create New Password Database** dialog, where you should specify file name and path where would be your new KeePass database file created.
+> It is recommended to store database to some synchronized folder (_like on DropBox, Google Drive, OneDrive etc ..._) or any folder that you backup periodically. If you PC is stolen or has some hardware issue, you will prevent loose of your sensitive data stored in KeePass database.
+3. After selecting file name and path you will see another dialog **Create Composite Master Key**, where you would see fields:
+   - **Master password** - 
