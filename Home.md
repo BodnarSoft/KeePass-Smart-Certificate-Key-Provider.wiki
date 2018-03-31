@@ -18,11 +18,17 @@ More basic details how to create new database [KeePass First Steps Tutorial](htt
 ## Create new KeePass database
 If you would like to start use the KeePass password manager to securely store any sensitive data (_passwords, files etc..._), you need to create new KeePass database (_an encrypted file with sensitive data_).
 
-1. To create new database you can press **Ctrl + N** or go to **File** menu and click **New**.
-2. Now you should see **Create New Password Database** dialog, where you should specify file name and path where would be your new KeePass database file created.
-> It is recommended to store database to some synchronized folder (_like on DropBox, Google Drive, OneDrive etc ..._) or any folder that you backup periodically. If you PC is stolen or has some hardware issue, you will prevent loose of your sensitive data stored in KeePass database.
+1. To create new database you can press **Ctrl + N** or go to **File** menu and click **New**
+2. Now you should see **Create New Password Database** dialog, where you should specify file name and path where would be your new KeePass database file created
+> It is recommended to store database to some synchronized folder (_like on DropBox, Google Drive, OneDrive etc ..._) or any folder that you backup periodically. If you PC is stolen or has some hardware issue, you will prevent loose of your sensitive data stored in KeePass database
 3. After selecting file name and path you will see another dialog **Create Composite Master Key**, where you would see fields:
    - **Master password** - enter a password that you will use to open KeePass database
-   - Repeat password - enter same password again for typo check (_if Master & Repeat password do not match, the Repeat password field would have red background_) 
-> Now you can click on **Ok** button (_**don't do that now**, this quote is for your information only_) and you would go to **Database settings** dialog and if you click **Ok** button again, you would see new opened KeePass database. After saving database (_press Ctrl + S or File / Save menu_) it will create new KeePass database file on your hard drive that is **encrypted** by your **Master password ONLY**.
+   - Repeat password - enter same password again for confirmation that you specified valid password (_if Master & Repeat password do not match, the Repeat password field would have red background_) 
+> Now you can click on **Ok** button (_**don't do that now**, this quote is for your information only_) and you would go to **Database settings** dialog and if you click **Ok** button again, you would see new opened KeePass database. After saving database (_press Ctrl + S or File / Save menu_) it will create new KeePass database file on your hard drive that is **encrypted** by your **Master password ONLY**
 > To use this plugin and add more security to new KeePass database, please **go to step 4 without clicking Ok button**.
+4. Click on **Show expert options** checkbox to expand advanced options of KeePass database
+5. Check **Key file / provider** checkbox and this will enable the drop-down on right side, where you can now select **Smart Certificate Provider** plugin
+6. Now you can click on **Ok** button to move to next dialog
+7. It should display available certificates in your Windows including certificates stored on your Smart Card. Select a certificate that you would like to use for additional encryption of your KeePass database
+> If you don't see your certificate, please insert your Smart Card into PC or import it in Windows store. More info in section bellow, how to import certificates on Smart Card or in your PC
+
