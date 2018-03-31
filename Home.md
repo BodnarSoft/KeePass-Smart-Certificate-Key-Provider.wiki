@@ -88,3 +88,12 @@ If you created or modified a KeePass database with **Smart Certificate Provider*
 3. If you are using **Smart Card**, you would be prompted **to enter a PIN**, to be able to use certificate for KeePass database encryption
 
 > This would only apply, if you reinsert your Smart Card, because Windows caches used PIN, so you don't have to enter it every time you use Smart Card. _This is feature of the Windows operating system_
+
+# Smart Cards
+To be more secure, I recommend to use Smart Card that adds additional security layer to your KeePass database. 
+**Reasons why to use Smart Card**: 
+* it requires to enter PIN before anyone can access any certificate stored on Smart Card
+* if you loose your Smart Card and someone will try to use it, there are only 3 attempts to enter valid PIN and if you don't enter valid PIN after 3rd try, the Smart Card is locked
+* the certificate's Private Key is not accessible to be read (_even from this plugin_), so someone can't stole your sensitive data
+* you can securely store KeePass database on shared online drive (_like DropBox, OneDrive, Google Drive etc..._), because you own the Smart Card so the certificate is safe
+* if you are worried about leaked password used to encrypt KeePass database or your database was stolen (_you lost laptop or some kind of virus / malware that can trace your keyboard inputs + it can upload somewhere your KeePass database_), you don't have to worry because, without the Smart Card and PIN no one would be able open the database
